@@ -50,7 +50,7 @@ I’m **Rocco Del Prete** — a student and developer passionate about algorithm
 
 - I enjoy sketching diagrams to explain complex concepts — it helps me (and others) understand them better.
 
-### ## 📊 GitHub Stats
+### 📊 GitHub Stats
 ![Rocco's GitHub stats](https://github-readme-stats.vercel.app/api?username=r-delprete&show_icons=true&theme=tokyonight)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=r-delprete&layout=compact&theme=tokyonight)
 ![GitHub Streak](https://streak-stats.demolab.com?user=r-delprete&theme=tokyonight&hide_border=false)
