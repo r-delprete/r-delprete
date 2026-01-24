@@ -48,7 +48,6 @@ I’m **Rocco Del Prete** — a student and developer passionate about algorithm
 
 ### ⚡ Fun fact
 
-- I once let an algorithm run for hours because I forgot a `break` statement! 😅
 - I enjoy sketching diagrams to explain complex concepts — it helps me (and others) understand them better.
 
 ### ## 📊 GitHub Stats
